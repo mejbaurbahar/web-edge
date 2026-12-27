@@ -25,9 +25,9 @@
 15. **kalabagan**
 16. **city_college**
 17. **bata_signal**
-18. **azimpur**
+18. **newmarket**
 19. **nilkhet**
-20. **newmarket**
+20. **azimpur**
 21. **eden_college**
 
 ---

@@ -10,8 +10,8 @@
 ## Complete Stop Sequence
 1. **ansar_camp**
 2. **mirpur1**
-3. **mirpur2**
-4. **sony_cinema**
+3. **sony_cinema**
+4. **mirpur2**
 5. **mirpur8**
 6. **mirpur9**
 7. **mirpur10**

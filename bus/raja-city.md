@@ -31,8 +31,8 @@
 21. **science_lab**
 22. **city_college**
 23. **jigatola**
-24. **shankar**
-25. **dhanmondi15**
+24. **dhanmondi15**
+25. **shankar**
 26. **star_kabab**
 27. **mohammadpur**
 28. **dhaka_uddan**

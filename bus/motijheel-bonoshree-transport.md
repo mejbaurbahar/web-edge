@@ -24,8 +24,8 @@
 14. **mouchak**
 15. **mogbazar**
 16. **moghbazar_crossing**
-17. **nabisco**
-18. **satrasta**
+17. **satrasta**
+18. **nabisco**
 19. **mohakhali**
 20. **mohakhali_flyover**
 21. **mohakhali_bus_stand**
