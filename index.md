@@ -9,7 +9,7 @@
 - **Email**: contact@koyjabo.com
 
 ## Core Transit Modes Covered
-1. **Dhaka Local Bus**: 466+ registered routes, 200+ operators, 2,412 stops, and route search.
+1. **Dhaka Local Bus**: 466+ registered routes, 200+ operators, 500+ stops, and route search.
 2. **Dhaka Metro Rail (MRT Line-6)**: 17 operational stations from Uttara North to Motijheel, 32-minute traversal, and Rapid Pass discounts.
 3. **Bangladesh Railway**: 255 intercity and commuter trains across 440+ stations nationwide.
 4. **Intercity Bus**: Long-distance highway operators, counter phone numbers, and booking links.

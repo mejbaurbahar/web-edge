@@ -13,9 +13,9 @@
 - **Citation Anchor**: `https://koyjabo.com/research/dhaka-metro-rail-data#finding-metro-speed`
 
 ### <a id="finding-metro-fares"></a>৳20 – ৳100 — Fare Spectrum
-- **Claim**: Official single-journey fares start at ৳20 for adjacent stations and cap at ৳100 for end-to-end traversal from Uttara North to Kamalapur.
+- **Claim**: Official single-journey fares start at ৳20 for adjacent stations and cap at ৳100 for end-to-end traversal from Uttara North to Motijheel.
 - **Context**: Rapid Pass and MRT Pass cardholders receive an automatic 10% discount on every journey.
-- **Bangla Summary**: মেট্রোরেলের সর্বনিম্ন ভাড়া ২০ টাকা এবং উত্তরা থেকে মতিঝিল/কমলাপুর পর্যন্ত সর্বোচ্চ ভাড়া ১০০ টাকা।
+- **Bangla Summary**: মেট্রোরেলের সর্বনিম্ন ভাড়া ২০ টাকা এবং উত্তরা থেকে মতিঝিল পর্যন্ত সর্বোচ্চ ভাড়া ১০০ টাকা।
 - **Citation Anchor**: `https://koyjabo.com/research/dhaka-metro-rail-data#finding-metro-fares`
 
 ### <a id="finding-metro-capacity"></a>60,000 / Hour — Peak Hourly Capacity

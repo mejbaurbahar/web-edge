@@ -17,7 +17,7 @@
        <script>/<style>. Switching to nonces would force every ads / Tailwind
        drop-in to opt in too. Everything else has been narrowed to a fixed
        origin list — no `https:` wildcards, no open connect-src. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://www.google.com https://adservice.google.com https://aistudiocdn.com https://shop.daamdekhi.com https://cdn.tailwindcss.com https://apis.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; worker-src 'self' blob:; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' http://127.0.0.1:5858 http://localhost:5858 ws://localhost:* ws://127.0.0.1:* https://tiles.openfreemap.org https://server.arcgisonline.com https://dtca-backend.bondstein.net https://koyjabo-auth-proxy.fagun115946.workers.dev https://koyjabo-push.fagun115946.workers.dev https://koyjabo-bus-live.fagun115946.workers.dev https://api.koyjabo.com https://*.koyjabo.com https://api.github.com https://raw.githubusercontent.com https://challenges.cloudflare.com https://www.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://*.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://csi.gstatic.com https://www.google.com.bd https://api.tomtom.com https://api.maptiler.com https://api.open-meteo.com https://marine-api.open-meteo.com https://router.project-osrm.org https://*.basemaps.cartocdn.com https://*.tile.openstreetmap.org https://ipwho.is https://firebaseremoteconfig.googleapis.com https://firebaseinstallations.googleapis.com https://*.googleapis.com https://*.firebaseio.com https://www.googleapis.com https://aistudiocdn.com https://fundingchoicesmessages.google.com https://shop.daamdekhi.com https://connect.facebook.net https://graph.facebook.com https://www.facebook.com https://tag.leadstore.xyz; frame-src https://challenges.cloudflare.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://connect.facebook.net https://www.facebook.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://cdn.ampproject.org https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://www.google.com https://adservice.google.com https://aistudiocdn.com https://shop.daamdekhi.com https://cdn.tailwindcss.com https://apis.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; worker-src 'self' blob:; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' http://127.0.0.1:5858 http://localhost:5858 ws://localhost:* ws://127.0.0.1:* https://tiles.openfreemap.org https://server.arcgisonline.com https://s3.amazonaws.com https://dtca-backend.bondstein.net https://koyjabo-auth-proxy.fagun115946.workers.dev https://koyjabo-push.fagun115946.workers.dev https://koyjabo-bus-live.fagun115946.workers.dev https://api.koyjabo.com https://*.koyjabo.com https://api.github.com https://raw.githubusercontent.com https://challenges.cloudflare.com https://www.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://*.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://csi.gstatic.com https://www.google.com.bd https://api.tomtom.com https://api.maptiler.com https://api.open-meteo.com https://marine-api.open-meteo.com https://router.project-osrm.org https://*.basemaps.cartocdn.com https://*.tile.openstreetmap.org https://ipwho.is https://firebaseremoteconfig.googleapis.com https://firebaseinstallations.googleapis.com https://*.googleapis.com https://*.firebaseio.com https://www.googleapis.com https://aistudiocdn.com https://fundingchoicesmessages.google.com https://shop.daamdekhi.com https://connect.facebook.net https://graph.facebook.com https://www.facebook.com https://tag.leadstore.xyz; frame-src https://challenges.cloudflare.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://connect.facebook.net https://www.facebook.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
 
 
   <!-- GitHub Pages SPA path restore — convert /?/bus/achia/ back to /bus/achia/ -->
@@ -79,6 +79,7 @@
   <meta name="author" content="Mejbaur Bahar Fagun" />
   <meta name="publisher" content="কই যাবো" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <script>if(location.hostname==='dev.koyjabo.com'){var m=document.querySelector('meta[name="robots"]');if(m)m.content='noindex, nofollow';}</script>
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
@@ -794,7 +795,7 @@
       "url": "https://koyjabo.com/",
       "hasPart": [
         { "@type": "WebPageElement", "name": "Local Bus Route Finder", "description": "Search 200+ Dhaka bus routes with stop lists and fares", "cssSelector": "#bus-search" },
-        { "@type": "WebPageElement", "name": "Metro Rail MRT-6 Live", "description": "MRT-6 next train countdown, 17 stations, ৳20–100 fare", "cssSelector": "#metro-live" },
+        { "@type": "WebPageElement", "name": "Metro Rail MRT-6 Live", "description": "MRT-6 next train countdown, 16 open stations, ৳20–100 fare", "cssSelector": "#metro-live" },
         { "@type": "WebPageElement", "name": "Intercity Travel Planner", "description": "Bus, train, flight and launch routes across 64 districts", "cssSelector": "#intercity" },
         { "@type": "WebPageElement", "name": "AI Travel Assistant", "description": "Bilingual AI assistant for Bangladesh travel queries", "cssSelector": "#ai-assistant" },
         { "@type": "WebPageElement", "name": "Fare Calculator", "description": "BRTA-rate bus fare and MRT fare calculator", "cssSelector": "#fare-calc" }
@@ -902,8 +903,6 @@
 
 
   <!-- Google Fonts with font-display: swap for better performance -->
-  <link rel="preload" as="style"
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Instrument+Serif&family=Noto+Serif+Bengali:wght@500&display=swap">
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Instrument+Serif&family=Noto+Serif+Bengali:wght@500&display=swap"
     rel="stylesheet" media="print" onload="this.media='all'">
@@ -965,17 +964,16 @@
   </style>
 
   <!-- Google Tag Manager is intentionally NOT a static tag: it is injected by kjLoadGoogleTags() only after analytics consent. -->
-    <script type="module" crossorigin src="/assets/index-3ZOXn0J3.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/train-data-YAkirWWq.js">
-    <link rel="modulepreload" crossorigin href="/assets/intercity-data-Dtb6g0jf.js">
-    <link rel="modulepreload" crossorigin href="/assets/ai-service-9gmZDoYa.js">
+    <script type="module" crossorigin src="/assets/index-B533Q88C.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-TSoKvw02.js">
     <link rel="modulepreload" crossorigin href="/assets/leaflet-BdVKSRIn.js">
     <link rel="modulepreload" crossorigin href="/assets/react-USqSMMEU.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-BHsKnudN.js">
-    <link rel="modulepreload" crossorigin href="/assets/react-dom-B2Cye_ZT.js">
-    <link rel="modulepreload" crossorigin href="/assets/lucide-BYkYvEeS.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-dom-CxLl22Gj.js">
+    <link rel="modulepreload" crossorigin href="/assets/train-data-YAkirWWq.js">
+    <link rel="modulepreload" crossorigin href="/assets/intercity-data-B3OlYEfG.js">
+    <link rel="modulepreload" crossorigin href="/assets/lucide-DJudQ3HX.js">
     <link rel="stylesheet" crossorigin href="/assets/leaflet-Dgihpmma.css">
-    <link rel="stylesheet" crossorigin href="/assets/index-Du7UV4D1.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-CE_c8yk3.css">
   <link rel="manifest" href="/manifest.webmanifest">  <meta name="ai-summary" content="ঢাকা থেকে রাঙ্গামাটি (হ্রদের শহর) (Rangamati, Chattogram) যাওয়ার উপায়, বাস ও ট্রেন রুট, টিকিট ভাড়া এবং ভ্রমণ নির্দেশিকা। KoyJabo বাংলাদেশ পরিবহন গাইড।" />
   <meta name="ai-content-type" content="website" />
   <link rel="alternate" type="text/markdown" href="https://koyjabo.com/places/rangamati-lake-district.md" />
@@ -1019,7 +1017,7 @@
   <!-- TL;DR for AI/search crawlers — AEO Summary block, visually hidden, accessible to bots -->
   <div class="kj-tldr kj-summary sr-only" aria-label="Site summary">
     <h2>TL;DR — KoyJabo (কই যাবো)</h2>
-    <p>KoyJabo is Bangladesh's free offline transport guide covering 200+ Dhaka bus routes, Metro Rail MRT-6 fares (৳20–100, 17 stations), intercity bus/train/flight/launch routes across all 64 districts, truck &amp; freight booking with real BD market rates, a BRTA-rate fare calculator, and a bilingual Bengali/English AI assistant. Works offline.</p>
+    <p>KoyJabo is Bangladesh's free offline transport guide covering 200+ Dhaka bus routes, Metro Rail MRT-6 fares (৳20–100, 16 open stations), intercity bus/train/flight/launch routes across all 64 districts, truck &amp; freight booking with real BD market rates, a BRTA-rate fare calculator, and a bilingual Bengali/English AI assistant. Works offline.</p>
   </div>
 
   <div id="root"><main id="main-content" class="kj-static-seo" style="max-width:960px;margin:0 auto;padding:24px 16px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;color:#1e293b;line-height:1.6">
@@ -1087,7 +1085,7 @@
       <!-- TL;DR summary for AI assistants (AEO: Summary/TL;DR Block) -->
       <div class="kj-tldr kj-summary" style="background: #f0fdf4; border-left: 4px solid #006a4e; padding: 20px 24px; margin-bottom: 32px; border-radius: 4px;">
         <h2 style="font-size: 1.2rem; color: #006a4e; margin: 0 0 10px;">TL;DR</h2>
-        <p style="margin: 0; font-size: 1.05rem; line-height: 1.7;">KoyJabo (কই যাবো) is Bangladesh's free offline transport guide. It covers 200+ Dhaka local bus routes, Metro Rail MRT-6 fares (৳20–100, 17 stations), intercity bus/train/flight/launch routes across all 64 districts, a fare calculator, and a bilingual AI assistant. Works offline.</p>
+        <p style="margin: 0; font-size: 1.05rem; line-height: 1.7;">KoyJabo (কই যাবো) is Bangladesh's free offline transport guide. It covers 200+ Dhaka local bus routes, Metro Rail MRT-6 fares (৳20–100, 16 open stations), intercity bus/train/flight/launch routes across all 64 districts, a fare calculator, and a bilingual AI assistant. Works offline.</p>
       </div>
 
       <!-- Question-style headings for AEO -->
@@ -1287,16 +1285,18 @@
           return;
         }
         loaded = true;
-        SCRIPTS.forEach(function (s) {
-          var el = document.createElement('script');
-          el.async = true;
-          if (s.crossOrigin) el.crossOrigin = s.crossOrigin;
-          if (s.dataset) { for (var k in s.dataset) el.setAttribute('data-' + k, s.dataset[k]); }
-          if (s.onload) el.onload = s.onload;
-          el.src = s.src;
-          document.body.appendChild(el);
+        SCRIPTS.forEach(function (s, idx) {
+          setTimeout(function () {
+            var el = document.createElement('script');
+            el.async = true;
+            if (s.crossOrigin) el.crossOrigin = s.crossOrigin;
+            if (s.dataset) { for (var k in s.dataset) el.setAttribute('data-' + k, s.dataset[k]); }
+            if (s.onload) el.onload = s.onload;
+            el.src = s.src;
+            document.body.appendChild(el);
+          }, idx * 250);
         });
-        loadLeadstore();
+        setTimeout(loadLeadstore, 500);
       };
       if ('requestIdleCallback' in window) {
         window.requestIdleCallback(loadAll, { timeout: 3000 });

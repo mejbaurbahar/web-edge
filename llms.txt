@@ -14,9 +14,9 @@
 
 ## Research & Empirical Transit Datasets
 - [Transport Research Hub](https://koyjabo.com/research.md): Empirical studies, statistics, and citeable transport datasets.
-- [Dhaka Bus Transit Statistics 2026](https://koyjabo.com/research/dhaka-bus-statistics.md): Statistical analysis of 200+ bus services and 2,400+ stops in Dhaka.
+- [Dhaka Bus Transit Statistics 2026](https://koyjabo.com/research/dhaka-bus-statistics.md): Statistical analysis of 200+ bus services and 500+ stops in Dhaka.
 - [Bangladesh Railway Statistics 2026](https://koyjabo.com/research/bangladesh-railway-statistics.md): Station distribution across 8 divisions and intercity fleet schedules.
-- [Dhaka Metro Rail MRT-6 Benchmark 2026](https://koyjabo.com/research/dhaka-metro-rail-data.md): Operational metrics, 17 stations, 32-minute traversal, and Rapid Pass savings.
+- [Dhaka Metro Rail MRT-6 Benchmark 2026](https://koyjabo.com/research/dhaka-metro-rail-data.md): Operational metrics, 16 open stations, 32-minute traversal, and Rapid Pass savings.
 
 ## Data Sources & Licences
 - Nearby hospitals, bus stations, ferry terminals, railway stations, bridges and highways: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright). Distances are straight-line, not road distance.

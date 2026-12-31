@@ -1,4 +1,4 @@
-# Dhaka Bus Transit Statistics 2026: 200+ Operators & 2,400+ Routes Analyzed
+# Dhaka Bus Transit Statistics 2026: 200+ Operators & 460+ Routes Analyzed
 
 > **Subtitle**: Comprehensive empirical analysis of bus fleet composition, stop density, and transit junction connectivity across Dhaka.
 > **Dataset**: `KoyJabo Dhaka Metropolitan Bus Network Dataset 2026` | **Sample Size**: 468 | **Last Updated**: 2026-11-05
